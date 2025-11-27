@@ -1,0 +1,53 @@
+body
+{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header 
+{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+}
+.container
+{
+    display: flex;
+    flex-wrap: wrap;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.box
+{
+    border-radius: 10px;
+    border: solid rgb(156, 165, 180);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.input-cont
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+input{
+    font-size: 15px;
+    height: 30px;
+}
+button{
+    height: 35px;
+    border-radius: 5px;
+    background-color: rgb(124, 129, 129);
+}
